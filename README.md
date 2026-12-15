@@ -1,0 +1,55 @@
+# Taller de píxeles
+
+Web para dibujar pixel art desde el móvil o el ordenador, animarlo y convertirlo en logos, stickers, GIF, vídeos y kits para redes sociales. Funciona entera en el navegador del usuario: no necesita servidor, base de datos ni cuentas.
+
+Versión: la última publicada (15 de diciembre de 2026, artefacto versión 1795490907-82ad).
+
+## Dónde está
+
+- **Web:** https://youniverseslab.github.io/tallerdepixeles
+- **Repositorio:** https://github.com/youniverseslab/tallerdepixeles (rama `main`; GitHub Pages la sirve desde la raíz). Para publicar un cambio basta con subirlo a `main`: en uno o dos minutos está en la web.
+- Forma parte de **YOUNIVERSES Lab** y comparte dirección con las demás apps del Lab, así que también comparte el almacenamiento del navegador. Sus datos usan nombres propios (`pixeles-…` y la base `taller-pixeles`); su service worker solo borra sus propias cachés (`taller-pixeles-…`) y entran en la copia de seguridad de https://youniverseslab.github.io/copia.
+- **Para retomarlo en otro chat:** lee también el `CONTEXTO.md` del repositorio privado `youniverseslab/projects` (cómo se trabaja en el Lab) y, al terminar, actualiza la ficha de Taller de píxeles en PROjects (estado y siguiente paso).
+
+## Archivos
+
+| Archivo | Qué es |
+|---|---|
+| `index.html` | La web completa: interfaz, herramientas, capas, exportación, proyectos, temas |
+| `pixel.html` | Enlace antiguo de Pixel Edition: guarda el tema Pixel y abre `index.html` |
+| `animar.js` | Animación automática (Rodar, Moneda, Botar, Flotar, Latir, Balancear, Temblar, Cruzar, Brillo, Colores) |
+| `logo.js` | Fuentes pixel, texto con estilo, efectos, creador de logos, plantillas, stickers (también animados), kit de canal y ZIP |
+| `tutorials.js` | Los 19 tutoriales en español e inglés |
+| `i18n.js`, `i18n-en.js` | Cambio de idioma ESP / ENG y el diccionario en inglés |
+| `manifest.json`, `sw.js`, `icon-192.png`, `icon-512.png` | Instalación como app y uso sin conexión |
+| `donut_example.json` | El ejemplo del donut rodando (128×128, 24 fotogramas) |
+| `favicon.png` | Icono de la pestaña |
+
+## Funciones
+
+- **Dibujo:** lápiz, goma, relleno, cuentagotas, formas en desplegable (línea, rectángulo, círculo, rellenas o no), trama, sombra, selección, texto y mover. Grosor de 1 a 6 px, espejo, cuadrícula y papel cebolla. Zoom y desplazamiento con dos dedos, y botón Centrar.
+- **Lienzos** cuadrados, horizontales o verticales de 16 a 512 px, o el tamaño exacto que quieras.
+- **Capas** (hasta 8): ocultar, ordenar, duplicar, unir y renombrar. Animar, Efectos, Texto y Mover trabajan solo en la capa marcada.
+- **Seleccionar, copiar, cortar, mover, borrar y pegar**, también entre fotogramas. El trozo pegado se puede voltear.
+- **Animación:** fotograma a fotograma, o automática con el botón Animar (10 movimientos con vista previa).
+- **Logo:** nombre y segunda línea; forma (moneda, escudo, placa, hexágono, cinta o solo texto), icono, 9 colores metálicos y 4 letras.
+- **Texto pixel** con acentos y ñ, 4 letras, tamaños ×1 a ×4, degradado, contorno y sombra.
+- **Efectos de un toque:** contorno, sombra, relieve 3D, brillo, degradado, pegatina, quitar fondo, 8 colores y espejo.
+- **Plantillas:** donut, moneda, escudo, galleta, personaje, corazón, bocadillo y rótulo.
+- **Exportar:** GIF animado, vídeo (MP4 o WebM según el navegador), PNG y tira de fotogramas, a varios tamaños.
+- **Stickers:** PNG o WebP de 512×512 con borde blanco; sticker animado para WhatsApp (WebP animado) y Telegram (WebM de hasta 3 s); kit de emotes para Twitch (28, 56, 112) y Discord (128).
+- **Kit de canal:** foto de perfil (800×800), banner de YouTube (2560×1440), cabeceras de X (1500×500) y Twitch (1200×480) y marca de agua (150×150). Fondo con degradado pixelado (radial, lineal o liso), brillo detrás del logo, patrón y nombre del canal.
+- **Mis proyectos:** guardar varios dibujos con nombre en el navegador.
+- **Compartir para remezclar:** un enlace con el dibujo dentro (solo con la web publicada).
+- **Temas** Claro, Oscuro y Pixel (tapete verde, madera y oro), **idioma ESP / ENG**, tutoriales y pantalla de bienvenida.
+- **Instalable como app** en Android (Chrome) e iPhone (Safari → Añadir a pantalla de inicio), con uso sin conexión.
+
+## Dónde se guardan los datos
+
+Todo se queda en el navegador de cada usuario (IndexedDB y localStorage). Nada se envía a ningún servidor. Si el usuario borra los datos del navegador, pierde sus proyectos, así que conviene que exporte lo importante. Una copia de seguridad de todos los proyectos en un archivo está pendiente de estudiar.
+
+## Compatibilidad
+
+- Chrome, Edge y Samsung Internet (Android y ordenador): todo funciona.
+- Safari (iPhone, iPad y Mac): todo salvo crear WebP. Los botones de WebP se ocultan solos y el PNG sirve en las apps de stickers. El vídeo sale en MP4 o WebM según la versión.
+- Firefox: todo salvo algunos formatos de vídeo; el GIF siempre funciona.
