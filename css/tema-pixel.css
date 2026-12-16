@@ -1,0 +1,42 @@
+/* Taller de píxeles · tema Pixel (la antigua Pixel Edition): chocolate, tapete verde, madera y oro */
+/* ---------- tema Pixel (la antigua Pixel Edition): chocolate, tapete verde, madera y oro ---------- */
+:root[data-theme="pixel"]{
+  --bg:#24140a; --panel:#331d0f; --card:#4a2b16; --ink:#f6ead2; --sub:#c7ad8a; --line:#120a04;
+  --accent:#f0c050; --accent-ink:#3a2008; --accent-soft:#5a3519; --danger:#e0604a;
+  --chk1:#e9e2d2; --chk2:#cfc4ad; --shadow:#00000088; color-scheme:dark;
+  --px:"Silkscreen",ui-monospace,monospace; --bev:inset 2px 2px 0 #6e4627,inset -2px -2px 0 #1a0e05,0 0 0 2px #120a04;
+  --bevin:inset 2px 2px 0 #1a0e05,inset -2px -2px 0 #6e4627,0 0 0 2px #120a04;
+  --bevgold:inset 2px 2px 0 #fff1bf,inset -2px -2px 0 #c88a24,0 0 0 2px #3a2008;
+}
+[data-theme="pixel"] body{font-family:"Atkinson Hyperlegible",system-ui,sans-serif}
+[data-theme="pixel"] .top{border-bottom:3px solid #120a04}
+[data-theme="pixel"] .top .title,[data-theme="pixel"] .sheet h2{font-family:var(--px);color:#f0c050;text-shadow:2px 2px 0 #5a3410;font-weight:400;letter-spacing:.3px}
+[data-theme="pixel"] .stage{background:radial-gradient(ellipse at center,#155a3e 0%,#0e3b29 55%,#0a2e20 100%);border:8px solid #6b3a1c;box-shadow:inset 0 0 0 2px #c88a24,inset 0 0 0 4px #3a1f0c}
+[data-theme="pixel"] .strip,[data-theme="pixel"] .toolbar{border-top:3px solid #120a04}
+[data-theme="pixel"] :is(.fa,.ibtn,.center-btn,.layer-chip,.chips button,.lacts button,.floatbar button,.effects button,.tgrid button,.big,.pcard button,.fps-step,.gear,.round,.swatches button,.inline input[type=color],.field){border-radius:0!important;border-color:transparent!important;box-shadow:var(--bev)}
+[data-theme="pixel"] :is(.fa,.ibtn,.center-btn,.layer-chip,.chips button,.lacts button,.floatbar button,.effects button,.tgrid button,.big,.pcard button,.round):active{box-shadow:var(--bevin)}
+[data-theme="pixel"] :is(.fa.magic,.pill,.big.primary,.round.play,.floatbar button.ok,#exportBtn,.lang button[aria-pressed="true"],.chips button[aria-pressed="true"],.effects button[aria-pressed="true"],.tb[aria-pressed="true"]){background:#f0c050!important;color:#3a2008!important;box-shadow:var(--bevgold)!important;border-radius:0!important}
+[data-theme="pixel"] :is(.fa,.big b,.chips button,.lacts button,.floatbar button,.effects button,.tgrid button span,.tb,.pill,.center-btn,.layer-chip,.seg button,.lang button,#exportBtn,.fps-step span){font-family:var(--px);font-weight:400;letter-spacing:.2px}
+[data-theme="pixel"] .fa,[data-theme="pixel"] .tb{font-size:11.5px}
+[data-theme="pixel"] .sheet{border-radius:0;border-top:3px solid #120a04;box-shadow:0 -4px 0 #6b3a1c}
+[data-theme="pixel"] .seg{border-radius:0;box-shadow:var(--bevin);background:#24140a}
+[data-theme="pixel"] .seg button{border-radius:0}
+[data-theme="pixel"] .seg button[aria-pressed="true"]{background:#4a2b16;box-shadow:var(--bev);color:#f0c050}
+[data-theme="pixel"] .lang{border-radius:0;box-shadow:var(--bevin);border:0}
+[data-theme="pixel"] .fr{border-radius:0;box-shadow:0 0 0 2px #120a04}
+[data-theme="pixel"] .fr[aria-current="true"]{border-color:#f0c050}
+[data-theme="pixel"] :is(.pcard,.prev,.anim-prev,.tut details,.kitprev){border-radius:0;border:0;box-shadow:var(--bevin);background:#2b170b}
+[data-theme="pixel"] .pcard.on{box-shadow:var(--bevin),0 0 0 2px #f0c050}
+[data-theme="pixel"] .toggle input{border-radius:0}
+[data-theme="pixel"] .toggle input::after{border-radius:0}
+[data-theme="pixel"] .zoom-chip,[data-theme="pixel"] .hintbar{border-radius:0;font-family:var(--px);font-size:11px}
+[data-theme="pixel"] .toast{border-radius:0;background:#f0c050;color:#3a2008;font-family:var(--px);font-size:12px;box-shadow:var(--bevgold)}
+[data-theme="pixel"] .tb[aria-pressed="true"] svg{color:#3a2008}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:16px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overscroll-behavior:none}
+body{position:fixed;inset:0;overflow:hidden;user-select:none;-webkit-user-select:none}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.app{display:flex;flex-direction:column;height:100%}
+

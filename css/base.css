@@ -1,0 +1,12 @@
+/* Taller de píxeles · colores de los temas Claro y Oscuro */
+:root{
+  --bg:#e9ecf1; --panel:#ffffff; --ink:#1b2130; --sub:#5d667a; --line:#d5dae3;
+  --accent:#3f5bd9; --accent-ink:#ffffff; --accent-soft:#e3e8fb; --danger:#c2412d;
+  --card:#ffffff; --chk1:#ffffff; --chk2:#e6e9ef; --shadow:#0000001a;
+  --safe-b: env(safe-area-inset-bottom, 0px); --safe-t: env(safe-area-inset-top, 0px);
+}
+:root[data-theme="dark"]{
+  --bg:#121419; --panel:#1b1f27; --card:#252a35; --ink:#e7eaf1; --sub:#9aa3b5; --line:#343a48;
+  --accent:#8b9dff; --accent-ink:#0f1222; --accent-soft:#2b3356; --danger:#ff7d66;
+  --chk1:#2a2f3a; --chk2:#333948; --shadow:#00000066; color-scheme:dark;
+}

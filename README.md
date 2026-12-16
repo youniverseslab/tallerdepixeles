@@ -15,15 +15,25 @@ Versión: la última publicada (15 de diciembre de 2026, artefacto versión 1795
 
 | Archivo | Qué es |
 |---|---|
-| `index.html` | La web completa: interfaz, herramientas, capas, exportación, proyectos, temas |
+| `index.html` | La estructura de la página y la lista de estilos y scripts |
+| `css/` | `base` (colores de Claro y Oscuro), `tema-pixel` (tema Pixel) e `interfaz` (todo lo demás), en ese orden |
+| `js/animar.js` | Animación automática (Rodar, Moneda, Botar, Flotar, Latir, Balancear, Temblar, Cruzar, Brillo, Colores) |
+| `js/logo.js` | Fuentes pixel, texto con estilo, efectos, creador de logos, plantillas, stickers (también animados), kit de canal y ZIP |
+| `js/tutorials.js` | Los 19 tutoriales en español e inglés |
+| `js/i18n.js`, `js/i18n-en.js` | Cambio de idioma ESP / ENG y el diccionario en inglés |
+| `js/` (resto) | La app, un archivo por función, en este orden: `iconos`, `tema` (temas y paletas), `estado`, `herramientas` (también color y fondo), `fotogramas` (también deshacer y reproducción), `boton-animar`, `texto-efectos` (también la capa flotante), `crear-logo` (también stickers y emotes), `proyectos` (también plantillas), `kit-canal` (también stickers animados), `compartir` (también instalar como app), `ayuda` (tutoriales y bienvenida), `capas` (también selección), `vista`, `dibujo`, `menu-importar` (también el ejemplo), `exportar`, `guardado` e `inicio` |
 | `pixel.html` | Enlace antiguo de Pixel Edition: guarda el tema Pixel y abre `index.html` |
-| `animar.js` | Animación automática (Rodar, Moneda, Botar, Flotar, Latir, Balancear, Temblar, Cruzar, Brillo, Colores) |
-| `logo.js` | Fuentes pixel, texto con estilo, efectos, creador de logos, plantillas, stickers (también animados), kit de canal y ZIP |
-| `tutorials.js` | Los 19 tutoriales en español e inglés |
-| `i18n.js`, `i18n-en.js` | Cambio de idioma ESP / ENG y el diccionario en inglés |
-| `manifest.json`, `sw.js`, `icon-192.png`, `icon-512.png` | Instalación como app y uso sin conexión |
+| `manifest.json`, `sw.js`, `icon-192.png`, `icon-512.png` | Instalación como app y uso sin conexión. **Si se añade o se renombra un archivo, hay que ponerlo en la lista de `sw.js` y subir su versión** (`taller-pixeles-vN`) |
 | `donut_example.json` | El ejemplo del donut rodando (128×128, 24 fotogramas) |
 | `favicon.png` | Icono de la pestaña |
+
+## Cómo está organizado el código
+
+Separado en archivos el 16/12/2026 sin cambiar nada de cómo se ve ni de cómo funciona (antes casi todo estaba en `index.html`).
+
+- Los archivos de `js/` son scripts normales que comparten las variables, no módulos `import`/`export`: así se sigue abriendo con doble clic en `index.html`, sin servidor. Antes la app iba dentro de una función `(() => { … })()`; ahora sus nombres son globales. Se comprobó que no chocan con los de `animar.js`, `logo.js`, `tutorials.js` ni los de idioma. Tres coinciden con nombres del navegador (`frames`, `stop`, `origin`), sin efecto porque la app ya los usaba como suyos.
+- **El orden importa:** `inicio.js` va siempre el último, porque arranca la app y lanza lo que va por detrás (registro del service worker y ajuste al cambiar el tamaño). Un archivo nuevo se añade antes de `inicio.js`, en `index.html` y en `sw.js`.
+- **Paquete de itch.io:** tiene que llevar las carpetas `css/` y `js/` además de `index.html`.
 
 ## Funciones
 
