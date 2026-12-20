@@ -68,3 +68,13 @@ Todo se queda en el navegador de cada usuario (IndexedDB y localStorage). Nada s
 ## Comprobación automática
 
 En cada subida, GitHub ejecuta `node scripts/comprobar.mjs` (`.github/workflows/comprobar.yml`). Revisa que el JavaScript no tenga errores de sintaxis (también el de dentro de los HTML), que los JSON se puedan leer y que existan los archivos a los que apuntan los HTML, los CSS, el manifest y la lista del service worker. Si algo falla, la subida sale con una ✗ roja y llega un correo. Se puede lanzar a mano antes de subir. Es el mismo script en todas las apps del Lab que lo usan.
+
+## Licencia
+
+El código de Taller de píxeles es software libre: puedes usarlo, estudiarlo, modificarlo y compartirlo bajo los términos de la [GNU General Public License, versión 3 o posterior](LICENSE). Si distribuyes una versión modificada, también debe ser software libre bajo la misma licencia y con su código disponible.
+
+Copyright © 2026 YOUNIVERSES. El nombre, el logotipo y la marca YOUNIVERSES no forman parte de la licencia: no se pueden usar sin permiso (por ejemplo, para presentar como oficial una versión modificada).
+
+Lo de terceros conserva su propia licencia:
+
+- Tipografías de `fuentes/`: Atkinson Hyperlegible, Silkscreen (SIL Open Font License 1.1). El texto de cada licencia, con su autor, está en `fuentes/licencias/`.
