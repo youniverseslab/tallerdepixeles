@@ -9,7 +9,7 @@ Versión: la última publicada (15 de diciembre de 2026, artefacto versión 1795
 - **Web:** https://youniverseslab.github.io/tallerdepixeles
 - **Repositorio:** https://github.com/youniverseslab/tallerdepixeles (rama `main`; GitHub Pages la sirve desde la raíz). Para publicar un cambio basta con subirlo a `main`: en uno o dos minutos está en la web.
 - Forma parte de **YOUNIVERSES Lab** y comparte dirección con las demás apps del Lab, así que también comparte el almacenamiento del navegador. Sus datos usan nombres propios (`pixeles-…` y la base `taller-pixeles`); su service worker solo borra sus propias cachés (`taller-pixeles-…`) y entran en la copia de seguridad de https://youniverseslab.github.io/copia.
-- **Para retomarlo en otro chat:** lee también el `CONTEXTO.md` del repositorio privado `youniverseslab/projects` (cómo se trabaja en el Lab) y, al terminar, actualiza la ficha de Taller de píxeles en PROjects (estado y siguiente paso).
+- **Para retomarlo en otro chat:** lee también el `CONTEXTO.md` del repositorio privado `youniverseslab/projects-datos` (cómo se trabaja en el Lab) y, al terminar, actualiza la ficha de Taller de píxeles en PROjects (estado y siguiente paso).
 
 ## Archivos
 
