@@ -64,3 +64,7 @@ Todo se queda en el navegador de cada usuario (IndexedDB y localStorage). Nada s
 - Chrome, Edge y Samsung Internet (Android y ordenador): todo funciona.
 - Safari (iPhone, iPad y Mac): todo salvo crear WebP. Los botones de WebP se ocultan solos y el PNG sirve en las apps de stickers. El vídeo sale en MP4 o WebM según la versión.
 - Firefox: todo salvo algunos formatos de vídeo; el GIF siempre funciona.
+
+## Comprobación automática
+
+En cada subida, GitHub ejecuta `node scripts/comprobar.mjs` (`.github/workflows/comprobar.yml`). Revisa que el JavaScript no tenga errores de sintaxis (también el de dentro de los HTML), que los JSON se puedan leer y que existan los archivos a los que apuntan los HTML, los CSS, el manifest y la lista del service worker. Si algo falla, la subida sale con una ✗ roja y llega un correo. Se puede lanzar a mano antes de subir. Es el mismo script en todas las apps del Lab que lo usan.
