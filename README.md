@@ -33,7 +33,8 @@ Separado en archivos el 16/12/2026 sin cambiar nada de cómo se ve ni de cómo f
 
 - Los archivos de `js/` son scripts normales que comparten las variables, no módulos `import`/`export`: así se sigue abriendo con doble clic en `index.html`, sin servidor. Antes la app iba dentro de una función `(() => { … })()`; ahora sus nombres son globales. Se comprobó que no chocan con los de `animar.js`, `logo.js`, `tutorials.js` ni los de idioma. Tres coinciden con nombres del navegador (`frames`, `stop`, `origin`), sin efecto porque la app ya los usaba como suyos.
 - **El orden importa:** `inicio.js` va siempre el último, porque arranca la app y lanza lo que va por detrás (registro del service worker y ajuste al cambiar el tamaño). Un archivo nuevo se añade antes de `inicio.js`, en `index.html` y en `sw.js`.
-- **Paquete de itch.io:** tiene que llevar las carpetas `css/` y `js/` además de `index.html`.
+- **Tipografías** (desde el 20/12/2026, ya no se cargan de Google Fonts): Silkscreen y Atkinson Hyperlegible están en `fuentes/` y se declaran en `css/fuentes.css`. Son los mismos archivos y las mismas declaraciones que servía Google Fonts, comprobados byte a byte. Salen de los paquetes `@fontsource` de npm. Así la app no carga nada de fuera y sin conexión también se ve con su letra.
+- **Paquete de itch.io:** tiene que llevar las carpetas `css/`, `js/` y `fuentes/` además de `index.html`.
 
 ## Funciones
 
